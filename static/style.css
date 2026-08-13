@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.chat-container {
+  background: #fff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 480px;
+  height: 640px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+.chat-header {
+  background: #2c5364;
+  color: white;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bot-icon {
+  font-size: 28px;
+}
+
+.chat-header h1 {
+  font-size: 17px;
+  margin: 0;
+}
+
+.chat-header p {
+  font-size: 12px;
+  margin: 2px 0 0 0;
+  opacity: 0.8;
+}
+
+.chat-window {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #f4f6f8;
+}
+
+.message {
+  display: flex;
+}
+
+.message.user {
+  justify-content: flex-end;
+}
+
+.bubble {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.message.bot .bubble {
+  background: #e4e9ee;
+  color: #222;
+  border-bottom-left-radius: 4px;
+}
+
+.message.user .bubble {
+  background: #2c5364;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.confidence {
+  font-size: 10px;
+  color: #999;
+  margin-top: 4px;
+}
+
+.suggestions {
+  display: flex;
+  gap: 8px;
+  padding: 0 16px 10px 16px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  background: #eef2f5;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  color: #333;
+}
+
+.chip:hover {
+  background: #dde5ea;
+}
+
+.chat-input-row {
+  display: flex;
+  padding: 12px;
+  border-top: 1px solid #eee;
+  gap: 8px;
+}
+
+#userInput {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+#userInput:focus {
+  outline: 2px solid #2c5364;
+}
+
+#sendBtn {
+  background: #2c5364;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#sendBtn:hover {
+  background: #21404b;
+}
+
+#sendBtn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}

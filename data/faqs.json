@@ -1,0 +1,22 @@
+[
+  {"question": "What are your business hours?", "answer": "We are open Monday to Saturday, 9 AM to 8 PM. We are closed on Sundays and public holidays."},
+  {"question": "How can I track my order?", "answer": "You can track your order from the 'My Orders' section after logging in. You'll also receive tracking updates via email and SMS."},
+  {"question": "What is your return policy?", "answer": "We offer a 7-day return policy from the date of delivery, as long as the product is unused and in its original packaging."},
+  {"question": "How do I cancel my order?", "answer": "You can cancel your order from the 'My Orders' page before it is shipped. Once shipped, cancellation is not possible, but you can request a return."},
+  {"question": "What payment methods do you accept?", "answer": "We accept credit/debit cards, UPI, net banking, and popular digital wallets. Cash on delivery is available for select locations."},
+  {"question": "How long does delivery take?", "answer": "Standard delivery takes 3-5 business days. Express delivery is available in select cities and takes 1-2 business days."},
+  {"question": "Do you offer international shipping?", "answer": "Currently we only ship within the country. International shipping support is coming soon."},
+  {"question": "How can I contact customer support?", "answer": "You can reach us via email at support@example.com, through live chat on our website, or by calling our helpline."},
+  {"question": "Is my payment information secure?", "answer": "Yes, all payments are processed through secure, encrypted payment gateways. We never store your card details on our servers."},
+  {"question": "Can I change my delivery address after placing an order?", "answer": "You can change your delivery address within 1 hour of placing the order, before it is processed for shipping."},
+  {"question": "How do I reset my password?", "answer": "Click on 'Forgot Password' on the login page, enter your registered email, and follow the link sent to your inbox to reset it."},
+  {"question": "Do you offer refunds?", "answer": "Yes, once a return is approved and the item is received, refunds are processed within 5-7 business days to your original payment method."},
+  {"question": "How do I apply a discount coupon?", "answer": "Enter your coupon code in the 'Apply Coupon' box at checkout before making the payment."},
+  {"question": "What should I do if I received a damaged product?", "answer": "Please raise a return request within 48 hours of delivery with photos of the damaged item, and we will arrange a replacement or refund."},
+  {"question": "Do you have a mobile app?", "answer": "Yes, our app is available for both Android and iOS. You can download it from the Play Store or App Store."},
+  {"question": "How do I create an account?", "answer": "Click on 'Sign Up' at the top of the page and fill in your name, email, and password to create a new account."},
+  {"question": "Can I order without creating an account?", "answer": "Yes, we support guest checkout, but creating an account lets you track orders and access exclusive offers."},
+  {"question": "What if an item is out of stock?", "answer": "You can click 'Notify Me' on the product page, and we'll email you as soon as the item is back in stock."},
+  {"question": "Do you offer gift wrapping?", "answer": "Yes, gift wrapping is available at checkout for a small additional fee."},
+  {"question": "How do I unsubscribe from marketing emails?", "answer": "Click the 'Unsubscribe' link at the bottom of any marketing email, or update your preferences in Account Settings."}
+]
